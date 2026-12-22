@@ -97,46 +97,6 @@ public RandomLetterChooser(String str)
       the <c>RandomLetterChooser</c> class and use the main method to test it.
     </p>
 
-    <datafile label="RandomStringChooserB" filename="RandomStringChooserB.java" editable="no" hide="yes">
-      <pre>
-        
-        
-   import java.util.List;
-   import java.util.ArrayList;
-
-   public class RandomStringChooser
-   {
-       /* field */
-       private List&amp;lt;String&amp;gt; words;
-
-       /* constructor */
-       public RandomStringChooser(String[] wordArray)
-       {
-           words = new ArrayList&amp;lt;String&amp;gt;();
-
-           for (String singleWord : wordArray)
-           {
-               words.add(singleWord);
-           }
-       }
-
-       /* getNext method */
-       public String getNext()
-       {
-           int pos = 0;
-
-           if (words.size() &gt; 0)
-           {
-               pos = (int) (Math.random() * words.size());
-
-               return (String) words.remove(pos);
-           }
-           return "NONE";
-        }
-   }
-      </pre>
-    </datafile>
-
     <activity label="RandomStrChooserB1">
       <statement>
         <p>
@@ -147,7 +107,7 @@ public RandomLetterChooser(String str)
         </p>
       </statement>
 
-      <program interactive="activecode" language="java" datafile="RandomStringChooserB.java">
+      <program interactive="activecode" language="java">
         <code>
 
 // Copy in your RandomStringChoose class from the last lesson.
